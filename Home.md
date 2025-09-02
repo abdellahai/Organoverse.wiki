@@ -8,24 +8,6 @@ The project aims to develop an AI-assisted workbench for plant mitochondrial and
 4. **AI-Powered Assembly Completion**: Polishes and completes genome assemblies using AI techniques.
 5. **Evaluation and Comparison Module**: Compares assembled genomes against reference structures and sizes.
 
-# Directory Tree
-```
-/workspace
-├── uploads
-│   ├── Author guidelines _ Bioinformatics _ Oxford Academic (1).pdf
-│   ├── Author guidelines _ Bioinformatics _ Oxford Academic.pdf
-│   ├── organoverse-project-recommendations (1).pdf
-│   └── organoverse-project-recommendations.pdf
-├── project_analysis.md
-└── system_design.md
-```
-
-# File Description Inventory
-- **Author guidelines _ Bioinformatics _ Oxford Academic (1).pdf**: Guidelines for manuscript preparation for publication.
-- **organoverse-project-recommendations (1).pdf**: Recommendations for building the AI-assisted workbench.
-- **project_analysis.md**: Structured report analyzing project requirements and constraints.
-- **system_design.md**: Document detailing the software architecture and modular framework of the workbench.
-
 # Technology Stack
 - AI/ML/DL frameworks (specifics to be determined)
 - Bioinformatics tools for genome assembly
